@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>مؤسسة سيماب SIMAP - عرض الحقائب المدرسية المملكة وتوصيل 58 ولاية</title>
+  <meta name="description" content="مؤسسة سيماب سعيدة ترحب بكم في العرض الخاص بالحقائب المدرسية المملوءة للطورين الابتدائي والمتوسط مع هدايا قيمة وتوصيل لجميع الولايات.">
+  <meta name="theme-color" content="#00361A">
+  
+  <link rel="icon" type="image/jpg" href="./images/logo.jpg.jpg">
+
+  <!-- الخطوط الفاخرة والأيقونات -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Canvas Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- ملف التنسيقات الرئيسي -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- شريط الإعلان العلوي -->
+  <div class="top-announcement">
+    <span class="badge-gold"><i class="fa-solid fa-gift"></i> عرض محدود</span>
+    <span>مبادرة تضامنية من مؤسسة سيماب | تخفيضات تصل إلى 30% + توصيل لـ 58 ولاية</span>
+    <div class="timer-box" id="countdown-timer">
+      <i class="fa-regular fa-clock" style="font-size: 0.8rem;"></i>
+      <span id="timer-hours">12</span>:<span id="timer-minutes">45</span>:<span id="timer-seconds">30</span>
+    </div>
+  </div>
+
+  <!-- الهيدر وشريط التنقل -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="logo-brand">
+        <div class="logo-img-wrapper">
+          <img src="./images/logo.jpg.jpg" alt="شعار مؤسسة سيماب Ets SIMAP" id="brand-logo-img" onerror="this.onerror=null; this.src='./public/logo.svg';" style="width:100%; height:100%; object-fit:contain;">
+        </div>
+        <div class="brand-text">
+          <h1>مؤسسة سيماب</h1>
+          <p>Ets. SIMAP - Saïda</p>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#offers">العروض والمنتجات</a></li>
+        <li><a href="#order">طلب الشراء</a></li>
+        <li><a href="#about">عن المؤسسة</a></li>
+        <li><a href="#faqs">الأسئلة الشائعة</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:0672909833" class="btn-header-cta" style="background: var(--accent-gold); color: #000;">
+          <i class="fa-solid fa-phone"></i> <span class="phone-number">0672 909 833</span>
+        </a>
+        <a href="#order" class="btn-header-cta">
+          <i class="fa-solid fa-cart-shopping"></i> اطلب الآن
+        </a>
+        <button class="btn-admin-icon" id="btn-toggle-admin" title="لوحة التحكم في الطلبات">
+          <i class="fa-solid fa-user-shield"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي (Hero Section) -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="pill-tag">
+          <i class="fa-solid fa-hand-holding-heart" style="color: var(--accent-gold);"></i> مبادرة تضامنية لدخول مدرسي ناجح #الكل_رابح
+        </div>
+
+        <h2 class="hero-title">
+          حقيبة مدرسية <span class="highlight">مملوءة بالكامل</span> بجميع المستلزمات لجميع الأطوار
+        </h2>
+
+        <p class="hero-description">
+          تسهيلاً على الأولياء ودعماً للجمعيات الخيرية، تقدم لكم <strong>مؤسسة سيماب (SIMAP)</strong> عروض الحقائب المدرسية المتكاملة مع هدايا قيمة وتوصيل سريع حتى باب منزلكم في جميع الولايات 58.
+        </p>
+
+        <div class="hero-features-list">
+          <div class="feature-item-pill">
+            <i class="fa-solid fa-circle-check"></i> أدوات ذات جودة عالية ممتازة
+          </div>
+          <div class="feature-item-pill">
+            <i class="fa-solid fa-circle-check"></i> هدية فاخرة داخل كل حقيبة
+          </div>
+          <div class="feature-item-pill">
+            <i class="fa-solid fa-circle-check"></i> توصيل 58 ولاية والدفع عند الاستلام
+          </div>
+          <div class="feature-item-pill">
+            <i class="fa-solid fa-circle-check"></i> أسعار خاصة للجمعيات والجملة
+          </div>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#order" class="btn-primary-large">
+            <i class="fa-solid fa-bag-shopping"></i> اختر حقيبتك واطلب الآن
+          </a>
+          <a href="#offers" class="btn-secondary-large">
+            <i class="fa-solid fa-eye"></i> استعرض مكونات العروض
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-visual-card">
+          <img src="./images/pack-primary.jpg.jpg" alt="حقيبة الطور الابتدائي - مؤسسة سيماب" class="hero-visual-img" id="hero-img-display">
+          
+          <div class="floating-badge badge-top-left">
+            <div class="badge-icon-box">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <div>
+              <div class="badge-text-title">خصم حقيقي 30%</div>
+              <div class="badge-text-sub">ابتداءً من 1700 د.ج فقط</div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom-right">
+            <div class="badge-icon-box" style="background: var(--accent-gold); color: #000;">
+              <i class="fa-solid fa-gift"></i>
+            </div>
+            <div>
+              <div class="badge-text-title">هدية طابلات تعليمية 8.5"</div>
+              <div class="badge-text-sub">للطور الابتدائي مجاناً</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم العروض والمنتجات -->
+  <section class="section" id="offers">
+    <div class="section-header">
+      <div class="section-subtitle">اختر العرض المناسب لمستوى طفلك</div>
+      <h3 class="section-title">عروض الحقائب المدرسية المملوءة 2026</h3>
+      <p class="section-desc">مكونات متكاملة تحتوي على كل ما يحتاجه التلميذ طوال السنة الدراسية دون الحاجة لشراء أي كراس أو أداة إضافية!</p>
+    </div>
+
+    <div class="products-grid" id="products-grid-container">
+      <!-- يتم تعبئة البطاقات ديناميكياً بواسطة JavaScript -->
+    </div>
+  </section>
+
+  <!-- قسم استلام الطلبات السريع والمبسط (Simple Checkout Form) -->
+  <section class="section order-section" id="order">
+    <div class="section-header">
+      <div class="section-subtitle">استمارة الطلب السريعة</div>
+      <h3 class="section-title">اطلب الآن في 15 ثانية فقط</h3>
+      <p class="section-desc">إملأ بياناتك البسيطة وسنتصل بك فوراً لتأكيد التوصيل والطلب!</p>
+    </div>
+
+    <div class="order-wrapper">
+      <div class="order-header-banner">
+        <h3><i class="fa-solid fa-cart-arrow-down"></i> تأكيد الطلب المباشر - مؤسسة سيماب</h3>
+        <p>التوصيل لـ 58 ولاية والطلب يصلك حتى باب منزلكم أو المكتب</p>
+      </div>
+
+      <form class="order-form-body" id="checkout-form">
+        
+        <!-- 1. اختيار العرض -->
+        <div class="form-group full-width">
+          <label class="form-label">
+            <i class="fa-solid fa-box-open" style="color: var(--primary-main);"></i> اختر العرض المطلوب <span class="req">*</span>
+          </label>
+          <div class="product-select-cards" id="product-options-container">
+            <!-- خيارات المنتجات -->
+          </div>
+        </div>
+
+        <!-- 2. الاسم واللقب ورقم الهاتف في السطر الأول -->
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="customer-name" class="form-label">
+              <i class="fa-solid fa-user"></i> الاسم واللقب <span class="req">*</span>
+            </label>
+            <input type="text" id="customer-name" class="form-control" placeholder="أدخل اسمك الكامل" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone" class="form-label">
+              <i class="fa-solid fa-phone"></i> رقم الهاتف <span class="req">*</span>
+            </label>
+            <input type="tel" id="customer-phone" class="form-control phone-number" dir="ltr" placeholder="06XX XX XX XX" required pattern="^(05|06|07)[0-9]{8}$" style="text-align:right;">
+          </div>
+        </div>
+
+        <!-- 3. الولاية والعنوان الكامل -->
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="customer-wilaya" class="form-label">
+              <i class="fa-solid fa-map-location-dot"></i> الولاية <span class="req">*</span>
+            </label>
+            <select id="customer-wilaya" class="form-control" required>
+              <option value="">-- اختر ولايتك (58 ولاية) --</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-address" class="form-label">
+              <i class="fa-solid fa-city"></i> البلدية والعنوان الكامل <span class="req">*</span>
+            </label>
+            <input type="text" id="customer-address" class="form-control" placeholder="اسم البلدية والحي أو الشارع" required>
+          </div>
+        </div>
+
+        <!-- 4. خيار التوصيل والكمية -->
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label">
+              <i class="fa-solid fa-truck-fast"></i> مكان الاستلام <span class="req">*</span>
+            </label>
+            <div class="delivery-type-group">
+              <div class="delivery-option selected" data-type="home">
+                <input type="radio" name="delivery_type" id="del-home" value="home" checked>
+                <label for="del-home" style="cursor:pointer; width:100%;">
+                  <i class="fa-solid fa-house-chimney"></i> توصيل للمنزل
+                </label>
+              </div>
+              <div class="delivery-option" data-type="desk">
+                <input type="radio" name="delivery_type" id="del-desk" value="desk">
+                <label for="del-desk" style="cursor:pointer; width:100%;">
+                  <i class="fa-solid fa-building-flag"></i> استلام من المكتب
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-quantity" class="form-label">
+              <i class="fa-solid fa-calculator"></i> الكمية
+            </label>
+            <div style="display:flex; align-items:center; gap:0.5rem;">
+              <button type="button" class="btn-secondary-large" id="btn-qty-minus" style="padding:0.5rem 1.15rem; font-size:1.1rem;">-</button>
+              <input type="number" id="customer-quantity" class="form-control" value="1" min="1" max="50" style="text-align:center; font-weight:900;" readonly>
+              <button type="button" class="btn-secondary-large" id="btn-qty-plus" style="padding:0.5rem 1.15rem; font-size:1.1rem;">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- تنبيه التوصيل البسيط -->
+        <div class="delivery-notice-pill">
+          <i class="fa-solid fa-circle-info" style="font-size:1.1rem;"></i>
+          <span>سنعلمكم بسعر التوصيل عند الاتصال لتأكيد الطلب هاتفياً</span>
+        </div>
+
+        <!-- حساب المبلغ المصحح -->
+        <div class="order-summary-box">
+          <div class="summary-row total" style="border-top:none; padding-top:0; margin-top:0;">
+            <span>المبلغ الإجمالي عند الاستلام:</span>
+            <span id="summary-total-price">0 د.ج</span>
+          </div>
+        </div>
+
+        <!-- أزرار الإرسال والواتساب السريعة -->
+        <div class="order-submit-actions">
+          <button type="submit" class="btn-submit-order">
+            <i class="fa-solid fa-paper-plane"></i> تأكيد الطلب المباشر الآن
+          </button>
+
+          <a href="#" id="btn-order-whatsapp-direct" class="btn-whatsapp-order" target="_blank">
+            <i class="fa-brands fa-whatsapp" style="font-size: 1.3rem;"></i> الطلب السريع عبر الواتساب (WhatsApp)
+          </a>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- قسم ضمانات الثقة والجمعيات -->
+  <section class="section">
+    <div class="trust-grid">
+      <div class="trust-card">
+        <div class="trust-icon-box">
+          <i class="fa-solid fa-hand-holding-heart"></i>
+        </div>
+        <h4>مبادرة تضامنية</h4>
+        <p>أسعار مدروسة وتضامنية لمساعدة الجمعيات والأسر المحتاجة على الدخول المدرسي.</p>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon-box">
+          <i class="fa-solid fa-box-open"></i>
+        </div>
+        <h4>مستلزمات متكاملة</h4>
+        <p>كراسات وأدوات مدرسية جودة أولى مختارة بعناية بدون أي نقص.</p>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon-box">
+          <i class="fa-solid fa-truck-fast"></i>
+        </div>
+        <h4>توصيل سريع 58 ولاية</h4>
+        <p>نرسل الطلبية لجميع الولايات مع إمكانية المعاينة والدفع عند الاستلام.</p>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon-box">
+          <i class="fa-solid fa-certificate"></i>
+        </div>
+        <h4>مؤسسة موثوقة</h4>
+        <p>مؤسسة سيماب (Ets. SIMAP) بسعيدة - شريككم الموثوق في الأدوات المدرسية والمكتبية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم بطاقة مؤسسة سيماب والمعلومات الرسمية -->
+  <section class="company-card-section" id="about">
+    <div class="company-card-container">
+      <div class="company-card-img-wrapper" style="background:#FFF; padding:10px; border-radius:20px; box-shadow:0 20px 40px rgba(0,0,0,0.3);">
+        <img src="./images/business-card.jpg.jpg" alt="شعار مؤسسة سيماب Ets SIMAP" onerror="this.onerror=null; this.src='./images/logo.jpg.jpg';" style="width:100%; height:auto; border-radius:12px;">
+      </div>
+
+      <div class="company-info-content">
+        <h3>مؤسسة سيماب | Ets. SIMAP</h3>
+        <p class="subtitle">Votre partenaire de confiance pour tous vos besoins - Qualité • Service • Confiance</p>
+        
+        <div class="info-details-list">
+          <div class="info-detail-item">
+            <div class="info-icon"><i class="fa-solid fa-store"></i></div>
+            <div><strong>مجال النشاط:</strong> بيع المواد المدرسية، المكتبية، الإعلام الآلي، الأثاث المكتبي بالجملة والتجزئة (VENTE EN GROS).</div>
+          </div>
+
+          <div class="info-detail-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div><strong>الهاتف والواتساب:</strong> <a href="tel:0672909833" style="color:var(--accent-gold); text-decoration:none; font-weight:900;"><span class="phone-number">0672 909 833</span></a></div>
+          </div>
+
+          <div class="info-detail-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><strong>البريد الإلكتروني:</strong> simap20dz@gmail.com</div>
+          </div>
+
+          <div class="info-detail-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><strong>العنوان الرئيسي:</strong> 06 شارع ماكس مارشان، سعيدة (بجوار مسجد المذاهب الأربعة) - رمز GPS: <code>R5J2+22F</code></div>
+          </div>
+
+          <div class="info-detail-item">
+            <div class="info-icon"><i class="fa-brands fa-facebook"></i></div>
+            <div><strong>صفحة الفايسبوك الرسمية:</strong> Ets SIMAP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- آراء الأولياء والجمعيات -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-subtitle">شهادات نعتز بها</div>
+      <h3 class="section-title">ماذا يقول أولياء الأمور والجمعيات عن سيماب؟</h3>
+    </div>
+
+    <div class="reviews-grid" id="reviews-container">
+      <!-- تعبئة المراجعات من JavaScript -->
+    </div>
+  </section>
+
+  <!-- الأسئلة الشائعة FAQ -->
+  <section class="section" id="faqs" style="background:#F1F5F9;">
+    <div class="section-header">
+      <div class="section-subtitle">إجابات عن تساؤلاتكم</div>
+      <h3 class="section-title">الأسئلة الشائعة</h3>
+    </div>
+
+    <div class="faq-container" id="faq-container">
+      <!-- تعبئة الأسئلة الشائعة بواسطة JavaScript -->
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:1rem;">
+          <img src="./images/logo.jpg.jpg" alt="Logo" style="width:44px; height:44px; border-radius:8px; background:#FFF; padding:2px;" onerror="this.onerror=null; this.src='./public/logo.svg';">
+          <h4 style="color:var(--accent-gold); margin:0;">مؤسسة سيماب - Ets SIMAP</h4>
+        </div>
+        <p>شريككم الموثوق في توفير المستلزمات المدرسية والمكتبية، أثاث المكاتب ومعدات الإعلام الآلي بأعلى جودة وأفضل الأسعار في سعيدة وكافة التراب الوطني.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <p><a href="#offers" style="color:inherit;">عروض الحقائب المدرسية</a></p>
+        <p><a href="#order" style="color:inherit;">استمارة الطلب المباشر</a></p>
+        <p><a href="#about" style="color:inherit;">بطاقة المؤسسة والاتصال</a></p>
+        <p><a href="#faqs" style="color:inherit;">الأسئلة الشائعة</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>تواصل معنا مباشرة</h4>
+        <p><i class="fa-solid fa-phone" style="color:var(--accent-gold);"></i> <span class="phone-number">0672 909 833</span></p>
+        <p><i class="fa-solid fa-envelope" style="color:var(--accent-gold);"></i> simap20dz@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot" style="color:var(--accent-gold);"></i> سعيدة - 06 شارع ماكس مارشان</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>جميع الحقوق محفوظة © 2026 لمؤسسة سيماب (Ets. SIMAP) | سعيدة، الجزائر</div>
+      <div>مبادرة تضامنية لدخول مدرسي أفضل #الكل_رابح</div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile Quick Order Bar (شريط طلب سفلي ثابت للهواتف) -->
+  <div class="floating-mobile-cta">
+    <a href="#order" class="btn-submit-order" style="padding: 0.85rem; font-size: 1.05rem; margin:0;">
+      <i class="fa-solid fa-cart-shopping"></i> اطلب الآن (الدفع عند الاستلام)
+    </a>
+  </div>
+
+  <!-- نافذة التأكيد الناجح للطلب Modal -->
+  <div class="modal-backdrop" id="success-modal">
+    <div class="modal-card">
+      <div class="modal-icon-success">
+        <i class="fa-solid fa-check" style="font-size: 2.2rem;"></i>
+      </div>
+      <h3 class="modal-title">تم استلام طلبكم بنجاح!</h3>
+      <p style="color: var(--text-secondary);">شكراً لثقتكم بمؤسسة سيماب. تم تسجيل طلبك في نظامنا وسيقوم فريق المبيعات بالتواصل معك هاتفياً وإعلامك بسعر التوصيل وتأكيد الشحن.</p>
+      
+      <div class="modal-details-receipt" id="receipt-details">
+        <!-- تفاصيل الفاتورة الإلكترونية -->
+      </div>
+
+      <div style="display:flex; gap:0.75rem; justify-content:center; margin-top:1.5rem;">
+        <button class="btn-primary-large" id="btn-close-modal" style="padding:0.75rem 1.5rem; font-size:0.95rem;">
+          <i class="fa-solid fa-check-double"></i> حسناً، رائع
+        </button>
+        <button class="btn-secondary-large" id="btn-print-receipt" style="padding:0.75rem 1.25rem; font-size:0.95rem;">
+          <i class="fa-solid fa-print"></i> طباعة الفاتورة
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- لوحة تحكم الإدارة (Admin Drawer) -->
+  <div class="admin-drawer" id="admin-drawer">
+    <div class="admin-header">
+      <div style="display:flex; align-items:center; gap:0.5rem;">
+        <i class="fa-solid fa-user-shield" style="color:var(--accent-gold); font-size:1.3rem;"></i>
+        <h4 style="font-size:1.1rem; font-weight:800;">لوحة إدارة الطلبات - مؤسسة سيماب</h4>
+      </div>
+      <button id="btn-close-admin" style="background:none; border:none; color:#FFF; font-size:1.5rem; cursor:pointer;">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="admin-body">
+      <div class="admin-stats-grid">
+        <div class="stat-box">
+          <h5>إجمالي الطلبات</h5>
+          <p id="stat-total-orders">0</p>
+        </div>
+        <div class="stat-box">
+          <h5>إجمالي المبيعات</h5>
+          <p id="stat-total-revenue">0 د.ج</p>
+        </div>
+        <div class="stat-box">
+          <h5>المنتج الأكثر طلباً</h5>
+          <p id="stat-top-product" style="font-size:0.9rem;">-</p>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
+        <h4 style="font-size:1rem; font-weight:800; color:var(--primary-deep);">سجل الطلبات الواردة</h4>
+        <div style="display:flex; gap:0.5rem;">
+          <button id="btn-export-csv" class="btn-secondary-large" style="padding:0.4rem 0.8rem; font-size:0.8rem;">
+            <i class="fa-solid fa-file-excel"></i> تصدير Excel / CSV
+          </button>
+          <button id="btn-clear-orders" class="btn-secondary-large" style="padding:0.4rem 0.8rem; font-size:0.8rem; color:var(--accent-red); border-color:var(--accent-red-soft);">
+            <i class="fa-solid fa-trash"></i> مسح السجل
+          </button>
+        </div>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>العميل</th>
+              <th>الهاتف</th>
+              <th>الولاية / البلدية / العنوان</th>
+              <th>المنتج والكمية</th>
+              <th>المبلغ</th>
+              <th>الحالة</th>
+              <th>التاريخ</th>
+            </tr>
+          </thead>
+          <tbody id="admin-orders-list">
+            <!-- قائمة الطلبات المسجلة محلياً -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- تحميل السكريبتات -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
